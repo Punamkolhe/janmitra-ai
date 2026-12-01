@@ -1,0 +1,16 @@
+services:
+  janmitra:
+    build: .
+    container_name: janmitra-ai
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_PATH: /app/data/janmitra.db
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+    volumes:
+      - janmitra_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  janmitra_data:

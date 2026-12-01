@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102c3a" />
+  <title>JanMitra AI — Your Voice, Your Access</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">J</span><span>JanMitra <b>AI</b><small>Aapki Awaaz, Sarkari Kaam Aasaan</small></span></a>
+    <span class="prototype-tag"><i></i> Working prototype</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CIVIC SERVICES, MADE ACCESSIBLE</p>
+        <h1>Government help<br><em>starts with your voice.</em></h1>
+        <p class="hero-sub">Talk naturally about civic complaints, government schemes or public services. JanMitra can help you understand the next steps and prepare a complaint for review.</p>
+        <div class="trust-line"><span>●</span> Marathi · हिन्दी · English</div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-circle"><div class="mic-art">🎙️</div><span class="wave wave-one"></span><span class="wave wave-two"></span><span class="wave wave-three"></span></div><div class="art-caption">Your voice matters</div></div>
+    </section>
+
+    <section class="workspace">
+      <div class="assistant-panel">
+        <div class="panel-heading"><div><p class="eyebrow">YOUR JANMITRA ASSISTANT</p><h2>How can I help you today?</h2></div><span class="online"><i></i> Ready</span></div>
+        <div class="language-row"><label for="language">Choose your language</label><select id="language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="mr-IN">मराठी</option></select></div>
+        <div id="conversation" class="conversation" aria-live="polite">
+          <div class="message assistant"><span class="avatar">J</span><div class="bubble"><b>Namaste! I'm JanMitra.</b><p>Talk to me naturally about a civic problem, government scheme or public service. You can ask questions and switch languages.</p></div></div>
+        </div>
+        <div class="voice-area">
+          <button id="micButton" class="mic-button" type="button" aria-label="Start speaking"><span class="mic-icon">🎙</span><span id="micLabel">Tap to speak</span></button>
+          <p id="voiceStatus" class="voice-status">Your browser may ask for microphone permission.</p>
+          <div class="input-row"><input id="textInput" type="text" placeholder="Ask anything or type here" autocomplete="off"/><button id="sendButton" type="button">Send</button></div>
+          <p class="privacy-note">Please don't share Aadhaar, bank details, OTPs or other sensitive information.</p>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="side-card steps-card"><p class="eyebrow">HOW IT WORKS</p><h3>Simple as a conversation</h3><ol class="steps"><li class="active"><span>1</span><div><b>Tell JanMitra what you need</b><small>Speak naturally</small></div></li><li><span>2</span><div><b>Understand your request</b><small>Ask follow-up questions</small></div></li><li><span>3</span><div><b>Review the next step</b><small>Check before taking action</small></div></li><li><span>4</span><div><b>Get helpful guidance</b><small>Official sources and next steps</small></div></li></ol></div>
+        <div class="side-card info-card"><div class="info-icon">ⓘ</div><div><b>Honest by design</b><p>AI chat requires a Gemini API key. Complaint records are saved only in JanMitra's demo database. This version does not submit government forms or monitor websites automatically.</p></div></div>
+        <button id="recentButton" class="recent-button" type="button">View saved demo complaints <span>→</span></button>
+      </aside>
+    </section>
+
+    <section id="receipt" class="receipt hidden" aria-live="polite"></section>
+    <section id="recentSection" class="recent-section hidden"><div class="recent-heading"><div><p class="eyebrow">LOCAL DEMO RECORDS</p><h2>Recent complaints</h2></div><button id="closeRecent" class="text-button" type="button">Close</button></div><div id="recentList"></div></section>
+    <footer><span>JanMitra AI</span><span>Prototype for civic access · Built for India</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
